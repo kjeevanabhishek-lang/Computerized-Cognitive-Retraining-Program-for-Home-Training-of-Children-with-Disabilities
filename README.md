@@ -1,0 +1,2 @@
+# Computerized-Cognitive-Retraining-Program-for-Home-Training-of-Children-with-Disabilities
+This project provides a computerized cognitive retraining program designed to support home-based intervention for children with developmental, learning, or cognitive disabilities. It offers structured, interactive, and engaging training modules aimed at improving essential cognitive skills such as attention, memory, problem-solving,.
